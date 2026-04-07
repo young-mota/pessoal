@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz Aniversário 💕</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffd6e7, #ffc0cb);
+      font-family: 'Comic Sans MS', cursive;
+      text-align: center;
+      padding: 50px;
+      color: #ff4d88;
+    }
+
+    .card {
+      background-color: #fff0f5;
+      border-radius: 25px;
+      padding: 30px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.3);
+    }
+
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    .heart {
+      font-size: 30px;
+      animation: pulse 1s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    button {
+      background-color: #ff85a2;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 20px;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    button:hover {
+      background-color: #ff5c8a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>🎂 Feliz Aniversário! 🎀</h1>
+    <p>
+      parabens  fofinha 💕<br>
+      nem acredito qu esse dia já chegou passou tão rapido  💖<br>
+      eu queria tar ai pra te dar um abraço mais eu to te mandando isso a meia noite provavel então nem liga  🌸
+    </p>
+
+    <div class="heart">💗💗💗</div>
+
+    <button onclick="mostrarMensagem()">Clique aqui 💌</button>
+
+    <p id="mensagemExtra" style="display:none; margin-top:20px;">
+      obrigado por tudo até hoje eu te acho uma pessoa muito especial e divertida obrigado por estar na minha vida Nunca esqueça o quanto você é especial! mais se você esquecer eu faço quetão de lembrar você com um verdadeiro obrigado por me aturar e ser sempre tão isadora (i de incrivel s de simpática a de ámavel d de divertida  o de o melhor falso do mundo  r de rinduculamente linda e a de a pessoa por quem eu me apaixonei ) com amor do seu fofinho favorito 
+    </p>
+  </div>
+
+  <script>
+    function mostrarMensagem() {
+      document.getElementById("mensagemExtra").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
